@@ -1,0 +1,41 @@
+Henrique <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pac-Man Animation</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: black;
+    }
+
+    .pacman {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: yellow;
+      position: relative;
+      animation: move 2s linear infinite;
+      clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+    }
+
+    @keyframes move {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(100vw);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="pacman"></div>
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,1 +1,1 @@
-Henrique 
+console.log("Pac-Man animation is running!");
